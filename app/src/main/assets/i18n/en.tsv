@@ -2013,17 +2013,10 @@ Ctrl + .：切换中英文标点(英文模式固定半角)。\nCtrl + 回车：�
 倪浩	=
 普通的候选长条	Normal candidate bar
  · 已选	 · selected
-原有图标 · 已选	Original icon · selected
-恢复原有图标	Restore original icon
-图标切换失败，未保存此次选择，请重试	Icon switch failed and this choice wasn't saved. Please try again
-图标设置	Icon settings
-桌面图标	Launcher icon
 字幕的桌面图标在「字幕 › 桌面显示“字幕”图标」。	The Captions launcher icon is under “Captions › Show “Captions” icon on home screen”.
 字幕 › 桌面显示“字幕”图标	Captions › Show “Captions” icon on home screen
-桌面图标底板	Icon background
 带底板	With background
 无底板	No background
-图标样式	Icon style
 长按多久输入角标：{0} 秒	Hold time for hints: {0} s
 长按时长：{0} 秒	Long-press time: {0} s
 长按时长	Long-press time
@@ -2620,8 +2613,6 @@ CPU 实测	CPU benchmark
 明细	Details
 语音二次校正空闲后释放	Release voice correction when idle
 语音模型空闲后全部释放	Release all voice models when idle
-按设备推荐配置	Recommended setup for this device
-语音、九键、联想用哪些模型，删掉用不到的	Which models voice, 9-key and prediction use; delete the ones you don't need
 {0} GB 内存	{0} GB memory
 {0} 核	{0} cores
 最高 {0} GHz	Up to {0} GHz
@@ -3797,7 +3788,6 @@ Shift、Ctrl、空格、删除键的小技巧	Tips for Shift, Ctrl, Space and De
 九键长按出数字。	On 9-key, long-press types the digit.
 也显示相册里最新的照片	Also show your latest photos
 五笔等常用方案在「扩展 › 方案」里获取。	Get common schemes like Wubi in “Extensions › Schemes”.
-从下面选一个图标。	Pick an icon below.
 以后可以随时重新设置。	You can redo this any time.
 依次切换已启用的语言	Cycle through enabled languages
 保留按键动效，关炫光和玻璃	Keep key animations; turn off glow and glass
@@ -3864,8 +3854,6 @@ Shift、Ctrl、空格、删除键的小技巧	Tips for Shift, Ctrl, Space and De
 回答几个问题，选好语音模型	Answer a few questions to pick speech models
 固定键盘上沿渐变过渡。	The top edge of the fixed keyboard fades in.
 固定键盘顶部是直角。	The fixed keyboard has square top corners.
-图标跟随「主题与外观」里的视觉样式。	The icon follows the visual style in “Theme & appearance”.
-图标颜色跟随键盘主题。	The icon color follows the keyboard theme.
 在 26 键、14 键字母上方加一排数字	Add a row of digits above the letters on QWERTY and 14-key
 数字行和字母一样高	Number row as tall as letters
 关着时数字行矮一点。键盘总高不变	When off, the number row is a bit shorter. Keyboard height stays the same
@@ -3909,7 +3897,6 @@ Shift、Ctrl、空格、删除键的小技巧	Tips for Shift, Ctrl, Space and De
 已安装的方案、词库和自定义配置	Installed schemes, dictionaries and custom settings
 已开启	Turned on
 布局、语音和手写会按这个语言。	Layout, voice and handwriting will follow this language.
-带底板时和其他图标大小一致	With a background, it matches other icons in size
 应用支持时，回车直接发送消息	Enter sends the message when the app supports it
 应用支持时，回车直接发送消息，长按回车换行	Enter sends the message when the app supports it; hold Enter for a new line
 应用本身另占 {0}	The app itself takes another {0}
